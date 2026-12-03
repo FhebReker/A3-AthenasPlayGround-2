@@ -1,0 +1,55 @@
+{
+  "currentTurn": 0,
+  "turnCount": 3,
+  "matchState": 0,
+  "units": [
+    {
+      "unitClass": 1,
+      "ownerFaction": 0,
+      "health": 16,
+      "actionState": 2,
+      "x": 2,
+      "y": 7
+    },
+    {
+      "unitClass": 2,
+      "ownerFaction": 0,
+      "health": 35,
+      "actionState": 2,
+      "x": 2,
+      "y": 5
+    },
+    {
+      "unitClass": 0,
+      "ownerFaction": 1,
+      "health": 13,
+      "actionState": 2,
+      "x": 1,
+      "y": 7
+    },
+    {
+      "unitClass": 2,
+      "ownerFaction": 1,
+      "health": 35,
+      "actionState": 2,
+      "x": 3,
+      "y": 8
+    },
+    {
+      "unitClass": 0,
+      "ownerFaction": 0,
+      "health": 0,
+      "actionState": 3,
+      "x": 1,
+      "y": 6
+    },
+    {
+      "unitClass": 1,
+      "ownerFaction": 1,
+      "health": 0,
+      "actionState": 3,
+      "x": 2,
+      "y": 6
+    }
+  ]
+}
